@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit Craft"
+  short_description: "Split commits and write strong messages."
+  default_prompt: "Help me split my changes into clean commits and write strong commit messages."
